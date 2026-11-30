@@ -5,6 +5,8 @@ import { fadeOut, num, safeStop, type NoteSpec, type Voice } from './synth/commo
 interface SampleBank {
   base: string;
   loop: boolean;
+  /** 击节：任何音高都敲这一下原录音，不把录音变速去凑音高 */
+  unpitched?: boolean;
   notes: Record<string, string>;
 }
 
@@ -59,6 +61,10 @@ function freqToMidi(freq: number) {
 
 /** 只认录音本身的音高。没有这一音的采样就空过去，不用别的音变速顶上。 */
 function exact(bank: SampleBank, midi: number) {
+  if (bank.unpitched) {
+    const file = bank.notes["0"] ?? Object.values(bank.notes)[0];
+    return file ? { midi, file } : null;
+  }
   const file = bank.notes[String(midi)];
   return file ? { midi, file } : null;
 }

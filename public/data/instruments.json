@@ -20,5 +20,65 @@
       { "id": "sanjiao", "name": "三角钢琴", "description": "原录音", "engine": "sample", "bank": "piano",
         "params": { "attack": 0.004, "release": 0.35, "level": 0.8, "legato": 0 } }
     ]
+  },
+  {
+    "id": "choir", "name": "合唱", "family": "人声",
+    "description": "素材库里的合唱录音，只保留音高误差在十五音分以内、又能连成一段的音：升 A3 到 A4。盖不住这首曲子时不能打开。按原速播放。",
+    "defaultOctaveShift": 0, "defaultGain": 0.55,
+    "sampleLow": 58, "sampleHigh": 69,
+    "presets": [
+      { "id": "ahh", "name": "啊", "description": "原录音", "engine": "sample", "bank": "choir",
+        "params": { "attack": 0.08, "release": 0.35, "level": 0.75, "legato": 0 } }
+    ]
+  },
+  {
+    "id": "pad", "name": "衬腔", "family": "氛围",
+    "description": "素材库里的长音衬腔，只保留音高误差在十五音分以内的一段：G3 到 A4。盖不住这首曲子时不能打开。音量偏低，导出时只提高了响度，没有改音高。",
+    "defaultOctaveShift": 0, "defaultGain": 0.7,
+    "sampleLow": 55, "sampleHigh": 69,
+    "presets": [
+      { "id": "yun", "name": "云", "description": "原录音", "engine": "sample", "bank": "pad",
+        "params": { "attack": 0.12, "release": 0.6, "level": 0.8, "legato": 0 } }
+    ]
+  },
+  {
+    "id": "bangzi", "name": "梆子", "family": "打击", "unpitched": true,
+    "description": "同一下梆子录音。每个音都敲这一下，不跟音高走，也不变速。",
+    "defaultOctaveShift": 0, "defaultGain": 0.45,
+    "sampleLow": 0, "sampleHigh": 127,
+    "presets": [
+      { "id": "mu", "name": "木击", "description": "原录音", "engine": "sample", "bank": "bangzi",
+        "params": { "attack": 0.001, "release": 0.12, "level": 0.7, "legato": 0 } }
+    ]
+  },
+  {
+    "id": "paigu", "name": "排鼓", "family": "打击", "unpitched": true,
+    "description": "同一下排鼓录音。每个音都敲这一下，不跟音高走，也不变速。",
+    "defaultOctaveShift": 0, "defaultGain": 0.55,
+    "sampleLow": 0, "sampleHigh": 127,
+    "presets": [
+      { "id": "gu", "name": "鼓心", "description": "原录音", "engine": "sample", "bank": "paigu",
+        "params": { "attack": 0.001, "release": 0.2, "level": 0.75, "legato": 0 } }
+    ]
+  },
+  {
+    "id": "muyu", "name": "木鱼", "family": "打击", "unpitched": true,
+    "description": "同一下木鱼录音。每个音都敲这一下，不跟音高走，也不变速。",
+    "defaultOctaveShift": 0, "defaultGain": 0.4,
+    "sampleLow": 0, "sampleHigh": 127,
+    "presets": [
+      { "id": "kou", "name": "叩", "description": "原录音", "engine": "sample", "bank": "muyu",
+        "params": { "attack": 0.001, "release": 0.08, "level": 0.65, "legato": 0 } }
+    ]
+  },
+  {
+    "id": "dagu", "name": "大鼓", "family": "打击", "unpitched": true,
+    "description": "同一下大鼓录音。每个音都敲这一下，不跟音高走，也不变速。",
+    "defaultOctaveShift": 0, "defaultGain": 0.6,
+    "sampleLow": 0, "sampleHigh": 127,
+    "presets": [
+      { "id": "gu", "name": "鼓心", "description": "原录音", "engine": "sample", "bank": "dagu",
+        "params": { "attack": 0.002, "release": 0.28, "level": 0.8, "legato": 0 } }
+    ]
   }
 ]

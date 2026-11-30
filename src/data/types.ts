@@ -236,7 +236,7 @@ export interface InstrumentPreset {
 export interface Instrument {
   id: string;
   name: string;
-  family: '弹拨' | '吹管' | '拉弦' | '键盘';
+  family: '弹拨' | '吹管' | '拉弦' | '键盘' | '人声' | '氛围' | '打击';
   description: string;
   /** 默认选用哪一组录音（以半音计）。只换录音，不把采样变速。 */
   defaultOctaveShift: number;
@@ -244,6 +244,8 @@ export interface Instrument {
   /** 这套录音实际覆盖的音高（MIDI）。超出范围的音区不提供，避免播到一半没声音。 */
   sampleLow: number;
   sampleHigh: number;
+  /** 击节：不跟音高，每个音都敲同一下原录音 */
+  unpitched?: boolean;
   presets: InstrumentPreset[];
 }
 

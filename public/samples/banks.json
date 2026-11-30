@@ -106,5 +106,76 @@
       "87": "87.mp3",
       "88": "88.mp3"
     }
+  },
+  "choir": {
+    "base": "samples/choir/",
+    "loop": true,
+    "notes": {
+      "58": "58.mp3",
+      "59": "59.mp3",
+      "60": "60.mp3",
+      "61": "61.mp3",
+      "62": "62.mp3",
+      "63": "63.mp3",
+      "64": "64.mp3",
+      "65": "65.mp3",
+      "66": "66.mp3",
+      "67": "67.mp3",
+      "68": "68.mp3",
+      "69": "69.mp3"
+    }
+  },
+  "pad": {
+    "base": "samples/pad/",
+    "loop": true,
+    "notes": {
+      "55": "55.mp3",
+      "56": "56.mp3",
+      "57": "57.mp3",
+      "58": "58.mp3",
+      "59": "59.mp3",
+      "60": "60.mp3",
+      "61": "61.mp3",
+      "62": "62.mp3",
+      "63": "63.mp3",
+      "64": "64.mp3",
+      "65": "65.mp3",
+      "66": "66.mp3",
+      "67": "67.mp3",
+      "68": "68.mp3",
+      "69": "69.mp3"
+    }
+  },
+  "bangzi": {
+    "base": "samples/bangzi/",
+    "loop": false,
+    "unpitched": true,
+    "notes": {
+      "0": "hit.mp3"
+    }
+  },
+  "paigu": {
+    "base": "samples/paigu/",
+    "loop": false,
+    "unpitched": true,
+    "notes": {
+      "0": "hit.mp3"
+    }
+  },
+  "muyu": {
+    "base": "samples/muyu/",
+    "loop": false,
+    "unpitched": true,
+    "notes": {
+      "0": "hit.mp3"
+    }
+  },
+  "dagu": {
+    "base": "samples/dagu/",
+    "loop": false,
+    "unpitched": true,
+    "notes": {
+      "0": "hit.mp3"
+    }
   }
 }

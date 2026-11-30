@@ -24,6 +24,7 @@ const OCTAVES = [
 ];
 
 function covers(inst: Instrument, shift: number, notes: number[]) {
+  if (inst.unpitched) return shift === 0;
   return notes.every((n) => n + shift >= inst.sampleLow && n + shift <= inst.sampleHigh);
 }
 
@@ -81,7 +82,7 @@ export function InstrumentRack({ instruments, layers, onChange, performances, ac
           const layer = layers.find((l) => l.instrumentId === inst.id);
           if (!layer) return null;
           const preset = inst.presets.find((p) => p.id === layer.presetId) ?? inst.presets[0];
-          const octaves = OCTAVES.filter((o) => !noteMidis.length || covers(inst, o.v, noteMidis));
+          const octaves = OCTAVES.filter((o) => (inst.unpitched ? o.v === 0 : !noteMidis.length || covers(inst, o.v, noteMidis)));
           const canPlay = octaves.length > 0;
           const lastOne = layer.enabled && enabledCount === 1;
           return (
@@ -157,7 +158,7 @@ export function InstrumentRack({ instruments, layers, onChange, performances, ac
           );
         })}
       </div>
-      <p className="rack-foot">这里只留能把整首曲子每个音都奏完的录音。洞箫用的是尺八。出处见「关于」。</p>
+      <p className="rack-foot">旋律乐器盖不住这首曲子的每个音时不能打开。击节不跟音高走，每次都是同一下原录音。洞箫用的是尺八。出处见「关于」。</p>
     </div>
   );
 }
