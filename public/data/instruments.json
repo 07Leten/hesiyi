@@ -22,6 +22,26 @@
     ]
   },
   {
+    "id": "dizi", "name": "笛子", "family": "吹管",
+    "description": "Hypnotriod 的 CC0 笛子。实奏大约是 G4 到 G6，更低的音由最近的实奏铺出来，方便整首试听。播放时不再变速。",
+    "defaultOctaveShift": 0, "defaultGain": 0.62,
+    "sampleLow": 50, "sampleHigh": 88,
+    "presets": [
+      { "id": "zhu", "name": "竹笛", "description": "试听用", "engine": "sample", "bank": "dizi",
+        "params": { "attack": 0.04, "release": 0.16, "level": 0.75, "legato": 0 } }
+    ]
+  },
+  {
+    "id": "guzheng", "name": "古筝", "family": "弹拨",
+    "description": "FluidR3 通用音色里的筝，也就是不少演奏软件点出来的那一种。每个音一条，按原速播放，供试听。",
+    "defaultOctaveShift": 0, "defaultGain": 0.7,
+    "sampleLow": 48, "sampleHigh": 90,
+    "presets": [
+      { "id": "zheng", "name": "筝", "description": "试听用", "engine": "sample", "bank": "guzheng",
+        "params": { "attack": 0.002, "release": 0.45, "level": 0.8, "legato": 0 } }
+    ]
+  },
+  {
     "id": "choir", "name": "合唱", "family": "人声",
     "description": "素材库里的合唱录音，只保留音高误差在十五音分以内、又能连成一段的音：升 A3 到 A4。盖不住这首曲子时不能打开。按原速播放。",
     "defaultOctaveShift": 0, "defaultGain": 0.55,

@@ -6,6 +6,8 @@
 | --- | --- | --- |
 | 钢琴 | Alexander Holm，Salamander Grand Piano（Yamaha C5），经 [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) 抽取，每个音一条 | CC BY 3.0 |
 | 洞箫 | Frank Wen，FluidR3 GM 的尺八采样（[midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts)），每个音一条。尺八是竖吹竹管，不是洞箫 | MIT |
+| 古筝 | 同上，FluidR3 的 Koto（筝）。演奏软件里的古筝通常就是这个通用音色，供试听 | CC BY 3.0 |
+| 笛子 | [Hypnotriod](https://freesound.org/people/Hypnotriod/packs/21613/) 的 C 调笛子。实奏约 G4–G6；更低的音由邻近实奏铺出，方便整首试听 | CC0 |
 
 古筝、二胡、竹笛的录音盖不住曲中全部音高。古琴、琵琶没有逐音且音高准确的开源录音。这些都已移除。
 
